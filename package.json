@@ -1,0 +1,20 @@
+{
+	"name": "mongodb-query-api-playground",
+	"private": true,
+	"description": "Four ways to write typed MongoDB queries in TypeScript, side by side",
+	"type": "module",
+	"scripts": {
+		"check": "node node_modules/typescript/bin/tsc -p . && node node_modules/ts7/bin/tsc -p .",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check"
+	},
+	"dependencies": {
+		"mongodb": "7.9.0",
+		"ts7": "npm:typescript@7.0.2",
+		"typescript": "5.9.3"
+	},
+	"devDependencies": {
+		"@types/node": "24.19.2",
+		"oxfmt": "0.82.0"
+	}
+}
